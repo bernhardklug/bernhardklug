@@ -2,6 +2,24 @@
   const yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
+  const toggle = document.querySelector("[data-theme-toggle]");
+  if (toggle) {
+    const apply = (theme) => {
+      document.documentElement.setAttribute("data-theme", theme);
+      toggle.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+    };
+    toggle.addEventListener("click", () => {
+      const next =
+        document.documentElement.getAttribute("data-theme") === "light"
+          ? "dark"
+          : "light";
+      apply(next);
+      try {
+        localStorage.setItem("md-theme", next);
+      } catch (_) {}
+    });
+  }
+
   const reduceMotion = window.matchMedia(
     "(prefers-reduced-motion: reduce)"
   ).matches;

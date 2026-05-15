@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Manus Dextra — Marketing for Business Services & AI Natives</title>
+    <title>Manus Dextra · Marketing for Business Services & AI Natives</title>
     <meta
       name="description"
       content="Manus Dextra is the marketing consultancy of Alexander Miklautz and Bernhard Klug. Strategy, brand, digital and growth for business services firms and AI-native companies."
@@ -14,6 +14,8 @@
       content="Marketing for business services and AI natives. No bullshit. Just leverage."
     />
     <meta name="theme-color" content="#2a2520" />
+    <link rel="alternate" hreflang="en" href="index.html" />
+    <link rel="alternate" hreflang="de" href="de.html" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,12 +23,23 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("md-theme");
+          var theme = saved || "dark";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (_) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="nav" id="top">
-      <a class="brand" href="#top" aria-label="Manus Dextra — home">
+      <a class="brand" href="#top" aria-label="Manus Dextra, home">
         <svg
           class="brand__mark"
           viewBox="0 0 69 83"
@@ -53,13 +66,52 @@
           <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
+      <a class="lang-switch" href="de.html" hreflang="de" lang="de" aria-label="Auf Deutsch ansehen">DE</a>
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="Toggle light and dark mode"
+        aria-pressed="false"
+        data-theme-toggle
+      >
+        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.4" />
+          <g stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+            <line x1="12" y1="2.4" x2="12" y2="5" />
+            <line x1="12" y1="19" x2="12" y2="21.6" />
+            <line x1="2.4" y1="12" x2="5" y2="12" />
+            <line x1="19" y1="12" x2="21.6" y2="12" />
+            <line x1="5.2" y1="5.2" x2="7" y2="7" />
+            <line x1="17" y1="17" x2="18.8" y2="18.8" />
+            <line x1="5.2" y1="18.8" x2="7" y2="17" />
+            <line x1="17" y1="7" x2="18.8" y2="5.2" />
+          </g>
+        </svg>
+        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path
+            d="M20.2 14.8A8 8 0 1 1 9.2 3.8a7 7 0 0 0 11 11Z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.4"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </button>
     </header>
 
     <main id="main">
       <!-- HERO -->
       <section class="hero">
+        <figure class="hero__photo">
+          <img
+            src="founders.png"
+            alt="Bernhard Klug and Alexander Miklautz at a walnut desk, side-lit"
+            loading="eager"
+            decoding="async"
+          />
+        </figure>
         <div class="hero__inner">
-          <p class="eyebrow">Marketing consultancy · Vienna</p>
+          <p class="eyebrow eyebrow--light">Marketing consultancy · Vienna</p>
           <h1 class="hero__title">
             <span>The right hand</span>
             <span>for serious brands.</span>
@@ -69,12 +121,17 @@
             <a href="#alexander">Alexander&nbsp;Miklautz</a> and
             <a href="#bernhard">Bernhard&nbsp;Klug</a>. We build brand,
             demand and trust for business services firms and AI-native
-            companies — quietly, precisely, and at executive level.
+            companies. Quietly, precisely, at executive level.
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="#contact">Start a conversation</a>
             <a class="btn btn--ghost" href="#services">What we do</a>
           </div>
+          <p class="hero__signature">
+            <span class="hero__signature-rule" aria-hidden="true"></span>
+            <em>Bernhard Klug &amp; Alexander Miklautz</em>
+            <span>Founders</span>
+          </p>
         </div>
         <div class="hero__meta" aria-hidden="true">
           <span>Est. 2026</span>
@@ -86,13 +143,13 @@
       <!-- APPROACH -->
       <section id="approach" class="section section--dark">
         <div class="section__head">
-          <p class="eyebrow eyebrow--light">01 — Approach</p>
+          <p class="eyebrow eyebrow--light">01 · Approach</p>
           <h2 class="section__title">No&nbsp;bullshit.<br />Just&nbsp;leverage.</h2>
         </div>
         <div class="approach">
           <p class="approach__lede">
-            Most marketing in the business services world is theatre —
-            decks, awards, vague taglines, no pipeline. We do the
+            Most marketing in the business services world is theatre.
+            Decks, awards, vague taglines, no pipeline. We do the
             opposite. Strategy you can defend in front of a managing
             partner. Execution you can put live on Monday.
           </p>
@@ -107,7 +164,7 @@
             <li>
               <h3>Measured, not loud</h3>
               <p>
-                Every initiative ties to a number — pipeline, brand
+                Every initiative ties to a number: pipeline, brand
                 lift, hire quality, partner economics. If it can't be
                 measured, we say so.
               </p>
@@ -123,8 +180,8 @@
             <li>
               <h3>Fluent in AI</h3>
               <p>
-                We use AI where it earns its place — research,
-                production, personalization — and we ignore it where
+                We use AI where it earns its place: research,
+                production, personalization. And we ignore it where
                 it doesn't. Native, not novelty.
               </p>
             </li>
@@ -135,7 +192,7 @@
       <!-- SERVICES -->
       <section id="services" class="section">
         <div class="section__head">
-          <p class="eyebrow">02 — Services</p>
+          <p class="eyebrow">02 · Services</p>
           <h2 class="section__title">Four disciplines.<br />One operating&nbsp;system.</h2>
         </div>
         <ol class="services">
@@ -146,7 +203,7 @@
               <p>
                 Positioning, narrative, visual and verbal identity.
                 Built to hold up in a boardroom, a pitch, a podcast and
-                a paid ad — without compromise.
+                a paid ad. Without compromise.
               </p>
               <ul>
                 <li>Positioning &amp; messaging architecture</li>
@@ -177,8 +234,8 @@
               <h3>Social</h3>
               <p>
                 LinkedIn-first social for partners, founders and firms.
-                Executive voice, editorial cadence, real engagement —
-                not ghost-written noise.
+                Executive voice, editorial cadence, real engagement.
+                Not ghost-written noise.
               </p>
               <ul>
                 <li>Executive &amp; founder LinkedIn</li>
@@ -209,7 +266,7 @@
       <!-- FOCUS -->
       <section id="focus" class="section section--olive">
         <div class="section__head">
-          <p class="eyebrow eyebrow--light">03 — Focus</p>
+          <p class="eyebrow eyebrow--light">03 · Focus</p>
           <h2 class="section__title">Two&nbsp;worlds.<br />The&nbsp;same&nbsp;rigor.</h2>
         </div>
         <div class="focus">
@@ -222,9 +279,9 @@
             <p>
               Selling expertise is not the same as selling a product.
               We've spent years inside the constraints of the
-              business-services world — partner politics, regulated
-              speech, long cycles, relationship-led revenue — and we
-              build marketing that respects all of it without becoming
+              business-services world. Partner politics, regulated
+              speech, long cycles, relationship-led revenue. We build
+              marketing that respects all of it without becoming
               invisible.
             </p>
             <ul class="tags">
@@ -262,7 +319,7 @@
       <!-- PARTNERS -->
       <section id="partners" class="section">
         <div class="section__head">
-          <p class="eyebrow">04 — Partners</p>
+          <p class="eyebrow">04 · Partners</p>
           <h2 class="section__title">Two&nbsp;principals.<br />Skin in the&nbsp;game.</h2>
         </div>
 
@@ -279,7 +336,7 @@
             </p>
             <p>
               Alexander leads strategic marketing, brand and customer
-              engagement at scale — events, digital, creative and
+              engagement at scale: events, digital, creative and
               automation under one roof. Before PwC he held senior
               marketing and sales roles at Wolf Theiss, Forbes DACH,
               XING and RBS Consulting, building content-driven
@@ -363,15 +420,15 @@
       <!-- CONTACT -->
       <section id="contact" class="section section--dark section--contact">
         <div class="contact">
-          <p class="eyebrow eyebrow--light">05 — Contact</p>
+          <p class="eyebrow eyebrow--light">05 · Contact</p>
           <h2 class="contact__title">
             Tell us what you're trying to&nbsp;build.
           </h2>
           <p class="contact__lede">
             We take on a small number of engagements per year. If your
-            firm or company is at an inflection point — a rebrand, a
+            firm or company is at an inflection point, a rebrand, a
             new category, a pipeline reset, an event series, a
-            leadership change — we'd like to hear about it.
+            leadership change, we'd like to hear about it.
           </p>
           <div class="contact__grid">
             <a class="contact__card" href="mailto:hello@manusdextra.com">
