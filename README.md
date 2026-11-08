@@ -1,5 +1,9 @@
-Hi
-<!---
-bernhardklug/bernhardklug is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# Manus Dextra
+
+Bilingual marketing consultancy website for Manus Dextra.
+
+- English: `index.html`
+- German: `de.html`
+- Typography: Satoshi from Fontshare
+
+Run locally with `python3 -m http.server 8000`.
